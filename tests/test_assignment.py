@@ -23,6 +23,8 @@ def test_gpa():
         print(f"\nTEST {i}: gpa.py INPUT: {input_text} EXPECT: {expected_output} ACTUAL: {output_text}")
         assert output_text.find(expected_output) >=0
         i += 1
+test_gpa()  # run immediately when this file is executed
+
 
 def test_numbers():
     import json
@@ -40,3 +42,11 @@ def test_numbers():
         actual_dict = json.loads(tmp)
         assert expected_dict == actual_dict
         i += 1
+test_numbers()  # run immediately when this file is executed
+# Note: the above two tests run immediately when this file is executed.
+# You can comment them out if you want to run them only via pytest.
+def test_hello():
+    print("Testing for Hello, World!")
+    output_text = run_python_script("./code/hello.py", input_text="")
+    assert output_text == 'Hello, World!'
+    print("Test for Hello, World! passed!")

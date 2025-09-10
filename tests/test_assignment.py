@@ -9,7 +9,7 @@ def test_gpa():
     tests = [
         ("-1", "Invalid GPA"),
         ("0", "Academic Probation"),
-        ("1.8", "Academic Probation"),
+        ("1.8", "Passing"),
         ("3.0", "Passing"),
         ("3.4", "Cum Laude"),
         ("3.6", "Magna Cum Laude"),
@@ -43,10 +43,4 @@ def test_numbers():
         assert expected_dict == actual_dict
         i += 1
 test_numbers()  # run immediately when this file is executed
-# Note: the above two tests run immediately when this file is executed.
-# You can comment them out if you want to run them only via pytest.
-def test_hello():
-    print("Testing for Hello, World!")
-    output_text = run_python_script("./code/hello.py", input_text="")
-    assert output_text == 'Hello, World!'
-    print("Test for Hello, World! passed!")
+

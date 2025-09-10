@@ -24,4 +24,3 @@ print(f"Result: {numbers}")
 
 import json
 print("Result: " + json.dumps(numbers))
-

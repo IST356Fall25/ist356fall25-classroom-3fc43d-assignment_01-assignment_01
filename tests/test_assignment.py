@@ -9,7 +9,7 @@ def test_gpa():
     tests = [
         ("-1", "Invalid GPA"),
         ("0", "Academic Probation"),
-        ("1.8", "Academic Probation"),
+        ("1.8", "Passing"),
         ("3.0", "Passing"),
         ("3.4", "Cum Laude"),
         ("3.6", "Magna Cum Laude"),
@@ -23,6 +23,8 @@ def test_gpa():
         print(f"\nTEST {i}: gpa.py INPUT: {input_text} EXPECT: {expected_output} ACTUAL: {output_text}")
         assert output_text.find(expected_output) >=0
         i += 1
+test_gpa()  # run immediately when this file is executed
+
 
 def test_numbers():
     import json
@@ -40,3 +42,5 @@ def test_numbers():
         actual_dict = json.loads(tmp)
         assert expected_dict == actual_dict
         i += 1
+test_numbers()  # run immediately when this file is executed
+

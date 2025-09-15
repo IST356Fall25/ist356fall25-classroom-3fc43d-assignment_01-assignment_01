@@ -11,4 +11,16 @@ For example, if the input is:
 The output should be:
 {'odd': [3, 5], 'even': [2, 4, 6]}
 '''
+numbers = {'odd': [], 'even': []}  
+while True:
+    n = int(input("Enter an integer (0 to stop): "))
+    if n == 0:
+        break
+    elif n % 2 == 0:
+        numbers['even'].append(n)
+    else:
+        numbers['odd'].append(n)    
+print(f"Result: {numbers}")
 
+import json
+print("Result: " + json.dumps(numbers))
